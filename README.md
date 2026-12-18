@@ -1,12 +1,12 @@
 <div align="center">
-  <h1>Halo, saya [Nama Kamu] 👋</h1>
+  <h1>Halo, saya Abdul Rahman Pasaribu 👋</h1>
   <p><strong>Pengembang Web Ringan • Otomasi Sistem • Infrastruktur Jaringan</strong></p>
 
   <p>
     <a href="https://linkedin.com/in/[username-linkedin]">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:[email-kamu@domain.com]">
+    <a href="mailto:[abdulrahmanpasribu12@gmail.com]">
       <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://[website-atau-portofolio-kamu]">
